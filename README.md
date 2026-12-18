@@ -62,7 +62,7 @@ CPU-Scheduling-Simulator/
 2. Clone this repository:
 
 ```bash
-git clone https://github.com/MohamedNady235/CPU-Scheduling-Simulator.git
+git clone https://github.com/AbdelrahmanAdelAbdelhamid/fcfs-cpu-scheduling-simulator
 ```
 
 3. Open the project directory:
@@ -103,11 +103,11 @@ First Come First Served (FCFS) is a non-preemptive CPU scheduling algorithm. Pro
 
 | Name | Student ID |
 |------|------------|
-| Mohamed Nady Mousa | 240100427 |
-| Yasmin Ahmed | 240100100 |
-| Hager Hussein | 240100179 |
-| Noha Rabie Khalifa | 240100404 |
-| Mostafa Amr Ahmed | 240100024 |
+| Abdelrahman Adel Abdelhamid Elsayed | 240100484 |
+| Hossam Ahmed Abdullah Abubakr | 240100542 |
+| Anas Ismail Hassan | 240100554 |
+| Abdelrahman Sultan Adly | 240100010 |
+| Sayed Ammar Sayed | 240100489 |
 
 ## Academic Project
 
