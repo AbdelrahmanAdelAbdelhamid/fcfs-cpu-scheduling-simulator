@@ -1,53 +1,53 @@
-
 # CPU Scheduling Simulator
 
-A desktop-based CPU Scheduling Simulator developed using **Python** and **Tkinter**, implementing the **First Come First Served (FCFS)** scheduling algorithm.
+A desktop-based CPU Scheduling Simulator developed using **Python**, **Tkinter**, and **Matplotlib**, implementing the **First Come First Served (FCFS)** scheduling algorithm with an animated dark-mode dashboard.
 
-The application allows users to enter process information, calculate scheduling metrics, and visualize CPU execution through an interactive Gantt Chart.
+The application allows users to enter process information, calculate scheduling metrics, explore a 2×2 Matplotlib analytics dashboard, and visualize CPU execution through an animated Gantt Chart.
 
 ## Project Overview
 
-This project demonstrates how the FCFS CPU scheduling algorithm works in Operating Systems. It calculates the Completion Time, Turnaround Time, and Waiting Time for each process and displays the results in a graphical interface.
+This project demonstrates how the FCFS CPU scheduling algorithm works in Operating Systems. It calculates the Completion Time, Turnaround Time, and Waiting Time for each process and displays the results in a modern, interactive graphical interface.
 
 ## Features
 
-- Dynamic process input generation.
-- FCFS scheduling implementation.
+- Dynamic process input generation (1 to 20 processes) with hover highlights.
+- FCFS scheduling implementation (`fcfs.py`).
 - Automatic calculation of:
   - Completion Time (CT)
   - Turnaround Time (TAT)
   - Waiting Time (WT)
-- Average Waiting Time and Average Turnaround Time.
-- Gantt Chart visualization.
-- CPU Idle Time representation.
-- Input validation and error handling.
-- Reset functionality.
-- Scrollable graphical interface.
-
-- ## Application Screenshots
+- Animated KPI cards: Average WT, Average TAT, CPU Utilization, and Throughput.
+- 2×2 Matplotlib Analytics Dashboard (Bar Chart, CPU Utilization Donut, Process Lifecycle Timeline, and Cumulative Completion Curve) with **Export PNG**.
+- Live animated Gantt Chart playback with **Replay** button and hover tooltips.
+- CPU Idle Time representation with diagonal hatching.
+- Input validation, error handling, reset functionality, and one-click sample loader.
+- Scrollable dark-themed graphical interface.
 
 ## Application Screenshots
 
 ### Main Interface
-[screenshots/Screenshot%202026-12-18%20170102.png]
+
 
 ### Inputs & KPI Metrics
-[screenshots/Screenshot%202026-12-18%20170000.png]
+
 
 ### Matplotlib Analytics Dashboard
-[screenshots/Screenshot%202026-12-18%20170041.png]
+
 
 ### Gantt Chart
-[screenshots/Screenshot%202026-12-18%20170052.png]
+
+
+## Technologies Used
+
 - Python
-- Tkinter
-- Tkinter ttk
+- Tkinter & Tkinter ttk
+- Matplotlib
 - Visual Studio Code
 
 ## Project Structure
 
 ```text
-CPU-Scheduling-Simulator/
+fcfs-cpu-scheduling-simulator/
 │
 ├── main.py
 ├── gui.py
@@ -55,6 +55,7 @@ CPU-Scheduling-Simulator/
 ├── fcfs.py
 ├── results.py
 ├── gantt_chart.py
+├── screenshots/
 ├── README.md
 ├── .gitignore
 └── FCFS_CPU_Scheduling_Simulator_Project_Report.docx
@@ -66,16 +67,22 @@ CPU-Scheduling-Simulator/
 2. Clone this repository:
 
 ```bash
-git clone https://github.com/AbdelrahmanAdelAbdelhamid/fcfs-cpu-scheduling-simulator
+git clone https://github.com/AbdelrahmanAdelAbdelhamid/fcfs-cpu-scheduling-simulator.git
 ```
 
 3. Open the project directory:
 
 ```bash
-cd CPU-Scheduling-Simulator
+cd fcfs-cpu-scheduling-simulator
 ```
 
-4. Run the application:
+4. Install Matplotlib:
+
+```bash
+pip install matplotlib
+```
+
+5. Run the application:
 
 ```bash
 python main.py
