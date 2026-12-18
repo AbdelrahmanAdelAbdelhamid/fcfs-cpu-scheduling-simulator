@@ -1,4 +1,4 @@
-# CPU Scheduling Simulator
+﻿# CPU Scheduling Simulator
 
 A desktop-based CPU Scheduling Simulator developed using **Python**, **Tkinter**, and **Matplotlib**, implementing the **First Come First Served (FCFS)** scheduling algorithm with an animated dark-mode dashboard.
 
@@ -26,16 +26,16 @@ This project demonstrates how the FCFS CPU scheduling algorithm works in Operati
 ## Application Screenshots
 
 ### Main Interface & KPI Metrics
-&lt;img src=&quot;screenshots/Screenshot%202026-12-18%20170000.png&quot; alt=&quot;Main Interface and KPI Metrics&quot; width=&quot;100%&quot; /&gt;
+<img src="screenshots/Screenshot%202026-12-18%20170000.png" alt="Main Interface and KPI Metrics" width="100%" />
 
 ### Matplotlib Analytics Dashboard
-&lt;img src=&quot;screenshots/Screenshot%202026-12-18%20170041.png&quot; alt=&quot;Matplotlib Analytics Dashboard&quot; width=&quot;100%&quot; /&gt;
+<img src="screenshots/Screenshot%202026-12-18%20170041.png" alt="Matplotlib Analytics Dashboard" width="100%" />
 
 ### Process Lifecycle & Completion Curve
-&lt;img src=&quot;screenshots/Screenshot%202026-12-18%20170052.png&quot; alt=&quot;Process Lifecycle and Completion Curve&quot; width=&quot;100%&quot; /&gt;
+<img src="screenshots/Screenshot%202026-12-18%20170052.png" alt="Process Lifecycle and Completion Curve" width="100%" />
 
 ### Results Table & Animated Gantt Chart
-&lt;img src=&quot;screenshots/Screenshot%202026-12-18%20170102.png&quot; alt=&quot;Results Table and Animated Gantt Chart&quot; width=&quot;100%&quot; /&gt;
+<img src="screenshots/Screenshot%202026-12-18%20170102.png" alt="Results Table and Animated Gantt Chart" width="100%" />
 
 ## Technologies Used
 
