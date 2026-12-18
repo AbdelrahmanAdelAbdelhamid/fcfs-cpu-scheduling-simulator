@@ -29,12 +29,16 @@ This project demonstrates how the FCFS CPU scheduling algorithm works in Operati
 ## Application Screenshots
 
 ### Main Interface
-![Main Interface](screenshots/main-interface.webp.jpeg)
+[screenshots/Screenshot%202026-12-18%20170102.png]
+
+### Inputs & KPI Metrics
+[screenshots/Screenshot%202026-12-18%20170000.png]
+
+### Matplotlib Analytics Dashboard
+[screenshots/Screenshot%202026-12-18%20170041.png]
 
 ### Gantt Chart
-![Gantt Chart](screenshots/gantt-chart.webp.jpeg)
-## Technologies Used
-
+[screenshots/Screenshot%202026-12-18%20170052.png]
 - Python
 - Tkinter
 - Tkinter ttk
